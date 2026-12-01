@@ -126,3 +126,64 @@ body {
   align-items: center;
   gap: 8px;
 }
+
+.customise {
+	background-color: #fff;
+	color: #212529;
+	padding: 64px 15px;
+	text-align: center;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 8px;
+}
+
+.price-card {
+	background-color: #043873;
+	color: #fff;
+	border-radius: 10px;
+	padding: 24px 14px;
+	text-align: left;
+	width: 100%;
+	margin-top: 0 auto;
+	list-style: none;
+	margin-left: 16px;
+}
+
+.price {
+	font-family: inter;
+	font-weight: 700;
+	font-style: bold;
+	font-size: 36px;
+	line-height: 100%;
+	letter-spacing: -2%;
+}
+
+.price-note {
+	font-family: inter;
+	font-weight: 400;
+	font-style: normal;
+	font-size: 16px;
+	line-height: 20px;
+	letter-spacing: -2%;
+}
+
+.plan-features {
+	font-family: inter;
+	font-weight: 400;
+	font-style: normal;
+	font-size: 16px;
+	line-height: 20px;
+	letter-spacing: -2%;
+}
+
+.plan {
+	background-color: #fff;
+	color: #212529;
+	padding: 64px 15px;
+	text-align: center;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 8px;
+}
